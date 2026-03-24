@@ -21,4 +21,7 @@ desktop.ini
 .idea/
 
 # Duplicate/extra files
+
+.claude
+
 EXTRA*
